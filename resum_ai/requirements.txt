@@ -1,5 +1,5 @@
 astrapy==1.4.0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pandas
 datasets
 langflow==1.0.19
